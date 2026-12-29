@@ -1062,6 +1062,9 @@ app = FastAPI(
     description="Multi-agent event planning orchestrated by an Event Manager.",
     version="1.0.0",
     lifespan=lifespan,
+    # Deployed behind Vercel's /api/* route, so docs must live under /api/.
+    docs_url="/api/docs",
+    openapi_url="/api/openapi.json",
 )
 
 app.add_middleware(
@@ -1094,7 +1097,7 @@ async def root() -> dict[str, Any]:
         "name": "EventHive AI",
         "status": "ok",
         "health": "healthy",
-        "docs": "/docs",
+        "docs": "/api/docs",
     }
 
 

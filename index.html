@@ -187,6 +187,14 @@
       border: 1px solid rgba(169, 183, 198, 0.45);
     }
     .btn-ghost:hover { border-color: var(--blush-petal); color: var(--blush-petal); }
+    /* Ghost buttons inside the light ivory panel need dark text/border,
+       otherwise near-white text on ivory is invisible (results actions). */
+    .panel .btn-ghost {
+      color: var(--text-dark);
+      border-color: rgba(45, 58, 71, 0.45);
+      background: rgba(255, 255, 255, 0.55);
+    }
+    .panel .btn-ghost:hover { border-color: var(--rosewood); color: var(--rosewood-deep); }
     .btn:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
       outline: 3px solid var(--focus);
       outline-offset: 3px;
@@ -500,7 +508,7 @@
       </a>
       <div class="nav-meta">
         <span id="healthPill" class="pill">Checking hive…</span>
-        <a class="pill" href="http://localhost:8000/docs" target="_blank" rel="noreferrer">API docs</a>
+        <a class="pill" href="/api/docs" target="_blank" rel="noreferrer">API docs</a>
       </div>
     </header>
 
